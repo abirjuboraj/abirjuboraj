@@ -274,19 +274,19 @@
           <tspan fill="#C084FC" font-weight="600">const</tspan> <tspan fill="#38BDF8">candidate</tspan> = {
         </text>
         <text x="0" y="38">
-          &nbsp;&nbsp;<tspan fill="#94A3B8">role:</tspan> <tspan fill="#34D399">"Full-Stack Web Engineer"</tspan>,
+          &#160;&#160;<tspan fill="#94A3B8">role:</tspan> <tspan fill="#34D399">"Full-Stack Web Engineer"</tspan>,
         </text>
         <text x="0" y="60">
-          &nbsp;&nbsp;<tspan fill="#94A3B8">focus:</tspan> [<tspan fill="#34D399">"React"</tspan>, <tspan fill="#34D399">"Next.js"</tspan>, <tspan fill="#34D399">"Node.js"</tspan>],
+          &#160;&#160;<tspan fill="#94A3B8">focus:</tspan> [<tspan fill="#34D399">"React"</tspan>, <tspan fill="#34D399">"Next.js"</tspan>, <tspan fill="#34D399">"Node.js"</tspan>],
         </text>
         <text x="0" y="82">
-          &nbsp;&nbsp;<tspan fill="#94A3B8">backend:</tspan> [<tspan fill="#34D399">"Express"</tspan>, <tspan fill="#34D399">"JWT"</tspan>, <tspan fill="#34D399">"MongoDB"</tspan>],
+          &#160;&#160;<tspan fill="#94A3B8">backend:</tspan> [<tspan fill="#34D399">"Express"</tspan>, <tspan fill="#34D399">"JWT"</tspan>, <tspan fill="#34D399">"MongoDB"</tspan>],
         </text>
         <text x="0" y="104">
-          &nbsp;&nbsp;<tspan fill="#94A3B8">project:</tspan> <tspan fill="#F59E0B">"StudioSpace (Full-Stack)"</tspan>,
+          &#160;&#160;<tspan fill="#94A3B8">project:</tspan> <tspan fill="#F59E0B">"StudioSpace (Full-Stack)"</tspan>,
         </text>
         <text x="0" y="126">
-          &nbsp;&nbsp;<tspan fill="#94A3B8">mindset:</tspan> <tspan fill="#34D399">"High Performance &amp; Clean Code"</tspan>
+          &#160;&#160;<tspan fill="#94A3B8">mindset:</tspan> <tspan fill="#34D399">"High Performance &amp; Clean Code"</tspan>
         </text>
         <text x="0" y="148">
           };
