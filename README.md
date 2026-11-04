@@ -58,7 +58,7 @@ I am a **Full-Stack Web Developer** passionate about turning complex requirement
 | Project | Summary | Tech Stack | Links |
 | :--- | :--- | :--- | :---: |
 | ⚡ **StudioSpace** <br/><sub>*(In Active Development)*</sub> | Full-stack platform for creative studios to manage schedules, workspace reservations, and workflows. | `React` `Next.js` `Node.js` `Express` `MongoDB` `JWT` | 🚧 *Coming Soon* |
-| 💪 **FITLOG** | Minimalist fitness log to track daily exercises, routines, and workout milestones in real-time. | `React` `Next.js` `Tailwind CSS` `JavaScript` | [🔗 Live Demo](https://b14-a6-fit-log.vercel.app/) |
+| 💪 **FITLOG** | Minimalist fitness log to track daily exercises, routines, and workout milestones in real-time. | `React` `Next.js` `Tailwind CSS` `JavaScript` | [🔗 Live Demo](https://b14-a6-fit-log.vercel.app/) |• [💻 Code](https://github.com/abirjuboraj/b14-a6-fit-log)
 | 🛒 **Bazar Dor** | Real-time commodity price tracking platform helping users compare daily essentials across markets. | `React` `Next.js` `Tailwind CSS` `JavaScript` | [🔗 Live Demo](https://b14-bazar-dor.vercel.app/) • [💻 Code](https://github.com/abirjuboraj/b14-Bazar-Dor) |
 | 📰 **Bangla News 24** | Responsive Bangla digital news portal featuring fast categorical filtering and reader-optimized layouts. | `React` `Next.js` `Tailwind CSS` `JavaScript` | [🔗 Live Demo](https://bangla-news-24-coral.vercel.app/) • [💻 Code](https://github.com/abirjuboraj/bangla-news-24) |
 
