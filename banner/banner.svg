@@ -1,199 +1,310 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" role="img" aria-label="Md. Abir Hossen Juboraj, FullStack Web Developer. Skills: HTML5, CSS3, JavaScript, TypeScript, React, Next.js, MongoDB, Better Auth" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5YzYzODZmZC1lZGZmLTQ1ZjEtODFhNS1iMmFiMzY3NmI2NmQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaH026NgMKot/JcLEuTvawWkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkZDk4OTExNi03YmI4LTQ3ODEtODk0OS0zZmIyYjRiMzZmOGVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo1JUcfa7NqchGFW7S4zMmRgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggKcUlpRj9DYEe0u+7D3H1qpPJTQlH2WOUpVXM3OpuQ2ukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaA/r6WLRKsh5knbeiKXdrsgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPF2zKq9I7c/bUrhUawPlnKMM5pA7c3FuaMiMi9uPEH9ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQEnZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjljNjM4NmZkLWVkZmYtNDVmMS04MWE1LWIyYWIzNjc2YjY2ZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjJjNDlmMmU5LTU5ODEtNDViNC1iNWRlLTQ2MDg2MTM5YzY1ZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCApxSWlGP0NgR7S77sPcfWqk8lNCUfZY5SlVczc6m5Da6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggh3bJgqihk7GUa2jcFrVoTCxbANrBnpiZTCkaAkEgWreiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggJHsFOxkl46br+M4ig/9rGHPopRftJbjKXXDbVEk7kXl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQN3ON8ZE3UJNrpVAcSexyAcqpWjR7AlW/6hinSqqNIoqY1/Mj7yAibd30SC/1NPf95thGHr74PLGMCj/8oSVcjA=</c2pa:manifest></metadata>
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1020"/><stop offset=".55" stop-color="#12203a"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
-<linearGradient id="accent"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
-<linearGradient id="winBorder" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity=".9"/><stop offset=".5" stop-color="#334155" stop-opacity=".9"/><stop offset="1" stop-color="#818cf8" stop-opacity=".9"/></linearGradient>
-<linearGradient id="nameGrad"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#bae6fd"/></linearGradient>
-<linearGradient id="beam"><stop offset="0" stop-color="#7dd3fc" stop-opacity="0"/><stop offset=".5" stop-color="#7dd3fc" stop-opacity=".09"/><stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/></linearGradient>
-<linearGradient id="nextFade" gradientUnits="userSpaceOnUse" x1="0" y1="13" x2="0" y2="22"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<radialGradient id="spot"><stop offset="0" stop-color="#38bdf8" stop-opacity=".22"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
-<radialGradient id="orbBlue"><stop offset="0" stop-color="#38bdf8" stop-opacity=".3"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
-<radialGradient id="orbIndigo"><stop offset="0" stop-color="#818cf8" stop-opacity=".34"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></radialGradient>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="50%" stop-color="#0a1226"/>
+      <stop offset="100%" stop-color="#0e1b38"/>
+    </linearGradient>
 
-<rect id="ib" width="64" height="64" rx="16"/>
-<path id="sh" d="M6 4h28l-2.5 27L20 36 8.5 31z"/>
-<path id="sh2" d="M20 6.5V34l9.6-3.3L31.8 6.5z"/>
-<path id="s-code" d="M9 8L3 14l6 6M19 8l6 6-6 6M16 6l-4 16"/>
-<path id="s-brace" d="M11 4C7 4 8 8 8 11c0 2-2 3-4 3 2 0 4 1 4 3 0 3-1 7 3 7M17 4c4 0 3 4 3 7 0 2 2 3 4 3-2 0-4 1-4 3 0 3 1 7-3 7"/>
-<path id="s-arrow" d="M3 10h10M3 18h10M16 7l7 7-7 7"/>
-<path id="s-semi" d="M14 9h.01M14 18v2c0 2-1 3-3 4"/>
-<path id="s-hash" d="M10 4L8 24M18 4l-2 20M4 10h20M3 18h20"/>
-<path id="s-paren" d="M10 4C5 10 5 18 10 24M18 4c5 6 5 14 0 20"/>
-<path id="s-bracket" d="M11 4H6v20h5M17 4h5v20h-5"/>
-<path id="s-slash" d="M9 22L14 6M17 22l5-16"/>
-<path id="s-frag" d="M10 6L4 14l6 8M18 6l6 8-6 8"/>
-<path id="s-term" d="M5 8l8 6-8 6M15 21h8"/>
-<path id="s-eq" d="M4 8h20M4 14h20M4 20h20"/>
-<g id="s-branch"><circle cx="8" cy="6" r="2.6"/><circle cx="8" cy="22" r="2.6"/><circle cx="20" cy="10" r="2.6"/><path d="M8 8.6v10.8M20 12.6C20 18 8 16 8 19.4"/></g>
-<g id="s-atom"><ellipse cx="14" cy="14" rx="11" ry="4.2"/><ellipse cx="14" cy="14" rx="11" ry="4.2" transform="rotate(60 14 14)"/><ellipse cx="14" cy="14" rx="11" ry="4.2" transform="rotate(120 14 14)"/><path d="M14 14h.01"/></g>
+    <!-- Animated Shimmer Gradient across Name -->
+    <linearGradient id="nameShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="35%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="65%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+      <animate attributeName="x1" from="-100%" to="100%" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" from="0%" to="200%" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
 
-<style>
-.sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
-.mono{font-family:Consolas,'SF Mono',Menlo,'Courier New',monospace}
-.eyebrow{font-size:13px;font-weight:600;fill:#7dd3fc;letter-spacing:3.5px}
-.name{font-size:44px;font-weight:700;fill:url(#nameGrad);letter-spacing:.5px}
-.role{font-size:21px;font-weight:600;fill:#94a3b8;letter-spacing:6px}
-.code{font-size:16px;fill:#cbd5e1}
-.ln{font-size:13px;fill:#475569}
-.kw{fill:#c084fc}.pr{fill:#38bdf8}.st{fill:#34d399}.pn{fill:#94a3b8}
-.cd{fill:#111c30;stroke:var(--c);stroke-opacity:.55}
-.ct{fill:var(--c);opacity:.07}
-.w{fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.lt{font-size:15px;font-weight:800;text-anchor:end}
-.gl{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.18}
-.a{stroke:#7dd3fc}.b{stroke:#a5b4fc}
-.in{opacity:0;animation:rise .8s ease-out forwards}
-.blob1{animation:drift 14s ease-in-out infinite alternate}
-.blob2{animation:drift 18s ease-in-out infinite alternate-reverse}
-.wave1{animation:sway 14s ease-in-out infinite alternate}
-.wave2{animation:sway 20s ease-in-out infinite alternate-reverse}
-.breath{animation:breath 6s ease-in-out infinite alternate}
-.cursor{animation:blink 1s steps(1) infinite}
-.bar,.eline{transform-box:fill-box;transform-origin:left;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}
-.fr,.fl,.fu{animation:flow var(--d) var(--t) linear infinite}
-.fr{--x:1320px;--y:0px}.fl{--x:-1320px;--y:0px}.fu{--x:0px;--y:-860px}
-@keyframes rise{to{opacity:1}}
-@keyframes drift{from{transform:translate(-25px,0)}to{transform:translate(25px,12px)}}
-@keyframes sway{from{transform:translateX(-40px)}to{transform:translateX(40px)}}
-@keyframes breath{from{opacity:.55}}
-@keyframes blink{50%{opacity:0}}
-@keyframes grow{from{transform:scaleX(0)}}
-@keyframes flow{0%{transform:translate(0,0);opacity:0}6%,94%{opacity:1}100%{transform:translate(var(--x),var(--y));opacity:0}}
-</style>
-</defs>
+    <!-- Subtitle Gradient -->
+    <linearGradient id="subGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
 
-<rect width="1200" height="400" fill="url(#bg)"/>
-<polygon points="300,0 420,0 180,400 60,400" fill="url(#beam)"/>
-<polygon points="640,0 700,0 520,400 460,400" fill="url(#beam)"/>
+    <!-- Card Background -->
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131D33" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0C1424" stop-opacity="0.85"/>
+    </linearGradient>
 
-<circle cx="910" cy="193" r="300" fill="url(#spot)"/>
-<g fill="none" stroke="#7dd3fc">
-<circle cx="910" cy="193" r="215" stroke-opacity=".1"/>
-<circle cx="910" cy="193" r="275" stroke-opacity=".07"/>
-<circle cx="910" cy="193" r="335" stroke-opacity=".05"/>
-</g>
+    <!-- Card Border Gradient with moving light -->
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.6"/>
+    </linearGradient>
 
-<circle class="blob1" cx="1040" cy="60" r="190" fill="url(#orbBlue)"/>
-<circle class="blob2" cx="230" cy="370" r="190" fill="url(#orbIndigo)"/>
-<path class="wave1" d="M-80 350C150 310 350 390 600 350S1050 310 1280 350V400H-80z" fill="#38bdf8" opacity=".1"/>
-<path class="wave2" d="M-80 372C200 340 400 400 650 370S1000 345 1280 374V400H-80z" fill="#818cf8" opacity=".14"/>
+    <!-- Radial Glows -->
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
 
-<g class="gl">
-<use href="#s-code" class="fr a" x="-50" y="12" style="--d:46s;--t:-5s"/>
-<use href="#s-hash" class="fr b" x="-50" y="14" style="--d:52s;--t:-24s"/>
-<use href="#s-brace" class="fr a" x="-50" y="10" style="--d:60s;--t:-41s"/>
-<use href="#s-arrow" class="fr b" x="-50" y="14" style="--d:44s;--t:-33s"/>
-<use href="#s-semi" class="fr a" x="-50" y="12" style="--d:56s;--t:-12s"/>
-<use href="#s-bracket" class="fl b" x="1240" y="352" style="--d:50s;--t:-8s"/>
-<use href="#s-paren" class="fl a" x="1240" y="356" style="--d:58s;--t:-30s"/>
-<use href="#s-atom" class="fl a" x="1240" y="350" style="--d:64s;--t:-44s"/>
-<use href="#s-branch" class="fl b" x="1240" y="356" style="--d:52s;--t:-18s"/>
-<use href="#s-term" class="fl a" x="1240" y="352" style="--d:46s;--t:-36s"/>
-<use href="#s-slash" class="fu b" x="590" y="380" style="--d:40s;--t:-9s"/>
-<use href="#s-branch" class="fu a" x="650" y="380" style="--d:46s;--t:-28s"/>
-<use href="#s-frag" class="fu a" x="600" y="380" style="--d:52s;--t:-42s"/>
-<use href="#s-atom" class="fu a" x="1160" y="380" style="--d:42s;--t:-6s"/>
-<use href="#s-code" class="fu b" x="1160" y="380" style="--d:50s;--t:-27s"/>
-<use href="#s-hash" class="fu a" x="1160" y="380" style="--d:56s;--t:-44s"/>
-<use href="#s-semi" class="fu a" x="22" y="380" style="--d:44s;--t:-10s"/>
-<use href="#s-brace" class="fu b" x="22" y="380" style="--d:52s;--t:-31s"/>
-<use href="#s-eq" class="fu a" x="22" y="380" style="--d:58s;--t:-46s"/>
-</g>
+    <radialGradient id="glowIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
 
-<g class="in" style="animation-delay:.1s">
-<rect class="eline" x="70" y="79" width="30" height="2" rx="1" fill="url(#accent)" style="animation-delay:.1s"/>
-<text class="sans eyebrow" x="112" y="84">RESPONSIVE  &#183;  ACCESSIBLE  &#183;  PERFORMANT</text>
-</g>
-<text class="sans name in" x="70" y="142" textLength="570" lengthAdjust="spacingAndGlyphs" style="animation-delay:.25s">Md. Abir Hossen Juboraj</text>
-<rect class="bar" x="70" y="162" width="96" height="4" rx="2" fill="url(#accent)" style="animation-delay:.5s"/>
-<text class="sans role in" x="70" y="206" style="animation-delay:.55s">FULLSTACK DEVELOPER</text>
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
 
-<!-- Skill icons: 64px each, 72px pitch -->
-<g class="in" transform="translate(70 246)" style="--c:#E34F26;animation-delay:.8s">
-<use href="#ib" class="cd"/><use href="#ib" class="ct"/>
-<g transform="translate(12 12)"><use href="#sh" fill="#E34F26"/><use href="#sh2" fill="#EF652A"/><path class="w" d="M26.5 12H14.2l.8 7.5h10.6l-.8 8.5-4.8 1.6-4.8-1.6-.3-3"/></g>
-</g>
-<g class="in" transform="translate(142 246)" style="--c:#1572B6;animation-delay:.95s">
-<use href="#ib" class="cd"/><use href="#ib" class="ct"/>
-<g transform="translate(12 12)"><use href="#sh" fill="#1572B6"/><use href="#sh2" fill="#33A9DC"/><path class="w" d="M14.5 12.5H26L21.5 19c4 0 5.1 2.6 4.6 5.6C25.6 27.6 23 29 20 29c-2.6 0-4.5-1-5.2-3.5"/></g>
-</g>
-<g class="in" transform="translate(214 246)" style="--c:#F7DF1E;animation-delay:1.1s">
-<use href="#ib" class="cd"/><use href="#ib" class="ct"/>
-<g transform="translate(12 12)"><rect x="4" y="4" width="32" height="32" rx="4" fill="#F7DF1E"/><text class="sans lt" x="34" y="33" fill="#111827">JS</text></g>
-</g>
-<g class="in" transform="translate(286 246)" style="--c:#3178C6;animation-delay:1.25s">
-<use href="#ib" class="cd"/><use href="#ib" class="ct"/>
-<g transform="translate(12 12)"><rect x="4" y="4" width="32" height="32" rx="4" fill="#3178C6"/><text class="sans lt" x="34" y="33" fill="#fff">TS</text></g>
-</g>
-<g class="in" transform="translate(358 246)" style="--c:#61DAFB;animation-delay:1.4s">
-<use href="#ib" class="cd"/><use href="#ib" class="ct"/>
-<g transform="translate(12 12)" fill="none" stroke="#61DAFB" stroke-width="1.9">
-<ellipse cx="20" cy="20" rx="15.5" ry="6"/>
-<ellipse cx="20" cy="20" rx="15.5" ry="6" transform="rotate(60 20 20)"/>
-<ellipse cx="20" cy="20" rx="15.5" ry="6" transform="rotate(120 20 20)"/>
-<circle cx="20" cy="20" r="2.8" fill="#61DAFB" stroke="none"/>
-</g>
-</g>
-<g class="in" transform="translate(430 246)" style="--c:#fff;animation-delay:1.55s">
-<use href="#ib" class="cd"/><use href="#ib" class="ct"/>
-<g transform="translate(12 12)" stroke="#fff" stroke-width="2.4" stroke-linecap="round">
-<circle cx="20" cy="20" r="16.5" fill="#000" stroke-opacity=".85" stroke-width="1.4"/>
-<path d="M14.5 13V27M14.5 13L26.5 28"/>
-<path d="M26 13v9" stroke="url(#nextFade)"/>
-</g>
-</g>
-<!-- MongoDB -->
-<g class="in" transform="translate(502 246)" style="--c:#47A248;animation-delay:1.7s">
-<use href="#ib" class="cd"/><use href="#ib" class="ct"/>
-<g transform="translate(12 12)">
-<path d="M20 3C24.5 9.5 29.5 14 29.5 22C29.5 28 25.5 32 21 33.2V38H19V33.2C14.5 32 10.5 28 10.5 22C10.5 14 15.5 9.5 20 3Z" fill="#47A248"/>
-<path d="M20 9V33" stroke="#B8C4C2" stroke-width="1.8" stroke-linecap="round" fill="none"/>
-</g>
-</g>
-<!-- Better Auth -->
-<g class="in" transform="translate(574 246)" style="--c:#fff;animation-delay:1.85s">
-<use href="#ib" class="cd"/><use href="#ib" class="ct"/>
-<g transform="translate(12 12)">
-<rect x="4" y="4" width="32" height="32" rx="7" fill="#fff"/>
-<path d="M14 10h8.5a5 5 0 0 1 0 10H14zM14 20h10a5 5 0 0 1 0 10H14z" fill="none" stroke="#0b1220" stroke-width="3" stroke-linejoin="round"/>
-</g>
-</g>
+    <!-- Subtle Architectural Grid Pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-width="0.75" stroke-opacity="0.08"/>
+      <circle cx="40" cy="40" r="1" fill="#38BDF8" fill-opacity="0.2"/>
+    </pattern>
 
-<ellipse class="breath" cx="910" cy="195" rx="290" ry="200" fill="url(#spot)"/>
-<g class="in" style="animation-delay:.4s">
-<rect x="690" y="62" width="440" height="262" rx="16" fill="#0b1220" stroke="url(#winBorder)" stroke-width="1.5"/>
-<path d="M690 78a16 16 0 0 1 16-16h408a16 16 0 0 1 16 16v22H690z" fill="#131d33"/>
-<circle cx="716" cy="81" r="6" fill="#f87171"/>
-<circle cx="738" cy="81" r="6" fill="#fbbf24"/>
-<circle cx="760" cy="81" r="6" fill="#34d399"/>
-<text class="mono" x="910" y="86" font-size="13" fill="#64748b" text-anchor="middle">profile.ts</text>
-<rect x="691" y="268" width="438" height="26" fill="#38bdf8" opacity=".07"/>
-<rect x="691" y="268" width="3" height="26" fill="#38bdf8"/>
-<g class="mono ln">
-<text x="708" y="130">1</text><text x="708" y="156">2</text><text x="708" y="182">3</text>
-<text x="708" y="208">4</text><text x="708" y="234">5</text><text x="708" y="260">6</text><text x="708" y="286">7</text>
-</g>
-<g class="mono code" xml:space="preserve">
-<text x="740" y="130" class="in" style="animation-delay:.9s"><tspan class="kw">const</tspan> <tspan class="pr">developer</tspan> <tspan class="pn">= {</tspan></text>
-<text x="740" y="156" class="in" style="animation-delay:1.2s">  <tspan class="pr">name</tspan><tspan class="pn">:</tspan> <tspan class="st">"Md. Abir Hossen Juboraj"</tspan><tspan class="pn">,</tspan></text>
-<text x="740" y="182" class="in" style="animation-delay:1.5s">  <tspan class="pr">role</tspan><tspan class="pn">:</tspan> <tspan class="st">"fullstack"</tspan><tspan class="pn">,</tspan></text>
-<text x="740" y="208" class="in" style="animation-delay:1.8s">  <tspan class="pr">stack</tspan><tspan class="pn">: [</tspan><tspan class="st">"React"</tspan><tspan class="pn">,</tspan> <tspan class="st">"Next.js"</tspan><tspan class="pn">],</tspan></text>
-<text x="740" y="234" class="in" style="animation-delay:2.1s">  <tspan class="pr">backend</tspan><tspan class="pn">: [</tspan><tspan class="st">"MongoDB"</tspan><tspan class="pn">,</tspan> <tspan class="st">"BetterAuth"</tspan><tspan class="pn">],</tspan></text>
+    <!-- Blur Filter for Ambient Glows -->
+    <filter id="blurGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="45"/>
+    </filter>
 
-<text x="740" y="286" class="in" style="animation-delay:2.7s"><tspan class="pn">};</tspan><tspan class="cursor pr">_</tspan></text>
-</g>
-<path d="M690 302h440v6a16 16 0 0 1-16 16H706a16 16 0 0 1-16-16z" fill="#131d33"/>
-<circle cx="710" cy="313" r="3.5" fill="#34d399"/>
-<text class="sans" x="722" y="317" font-size="11" fill="#64748b">TypeScript</text>
-<text class="sans" x="1110" y="317" font-size="11" fill="#64748b" text-anchor="end">Ln 7, Col 3</text>
-</g>
+    <!-- Floating Code Symbols -->
+    <g id="sym-code"><path d="M9 8L3 14l6 6M19 8l6 6-6 6M16 6l-4 16" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round"/></g>
+    <g id="sym-brace"><path d="M11 4C7 4 8 8 8 11c0 2-2 3-4 3 2 0 4 1 4 3 0 3-1 7 3 7M17 4c4 0 3 4 3 7 0 2 2 3 4 3-2 0-4 1-4 3 0 3 1 7-3 7" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-linecap="round"/></g>
+    <g id="sym-atom"><ellipse cx="12" cy="12" rx="10" ry="3.8" fill="none" stroke="#61DAFB" stroke-width="1.4"/><ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(60 12 12)" fill="none" stroke="#61DAFB" stroke-width="1.4"/><ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(120 12 12)" fill="none" stroke="#61DAFB" stroke-width="1.4"/><circle cx="12" cy="12" r="2" fill="#61DAFB"/></g>
+  </defs>
 
-<g class="in" style="animation-delay:2.2s">
-<rect x="1096" y="28" width="46" height="46" rx="13" fill="#0f1a2e" stroke="#38bdf8" stroke-opacity=".5"/>
-<text class="mono" x="1119" y="57" font-size="17" font-weight="700" fill="#38bdf8" text-anchor="middle">&lt;/&gt;</text>
-</g>
-<g class="in" style="animation-delay:2.5s">
-<rect x="626" y="322" width="46" height="46" rx="13" fill="#0f1a2e" stroke="#818cf8" stroke-opacity=".5"/>
-<text class="mono" x="649" y="351" font-size="17" font-weight="700" fill="#818cf8" text-anchor="middle">{ }</text>
-</g>
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, Monaco, monospace; }
+
+    /* Keyframe Animations */
+    @keyframes pulseScale {
+      0%, 100% { transform: scale(1) translate(0, 0); opacity: 0.35; }
+      50% { transform: scale(1.15) translate(15px, -10px); opacity: 0.55; }
+    }
+
+    @keyframes pulseIndigo {
+      0%, 100% { transform: scale(1) translate(0, 0); opacity: 0.3; }
+      50% { transform: scale(1.18) translate(-20px, 15px); opacity: 0.5; }
+    }
+
+    @keyframes statusRadar {
+      0% { r: 4.5px; opacity: 0.9; }
+      70% { r: 12px; opacity: 0; }
+      100% { r: 12px; opacity: 0; }
+    }
+
+    @keyframes floatY1 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+
+    @keyframes floatY2 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes floatY3 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    @keyframes driftSymbol {
+      0% { transform: translateY(0px) rotate(0deg); opacity: 0.12; }
+      50% { transform: translateY(-14px) rotate(8deg); opacity: 0.28; }
+      100% { transform: translateY(0px) rotate(0deg); opacity: 0.12; }
+    }
+
+    /* Applied Animation Classes */
+    .orb-cyan { animation: pulseScale 10s ease-in-out infinite alternate; transform-origin: 180px 180px; }
+    .orb-indigo { animation: pulseIndigo 12s ease-in-out infinite alternate; transform-origin: 980px 140px; }
+    .radar-pulse { animation: statusRadar 2s cubic-bezier(0.2, 0.8, 0.2, 1) infinite; }
+    .terminal-cursor { animation: cursorBlink 1s infinite; }
+    .badge-float-1 { animation: floatY1 5s ease-in-out infinite; }
+    .badge-float-2 { animation: floatY2 6s ease-in-out infinite; animation-delay: -1.5s; }
+    .badge-float-3 { animation: floatY3 5.5s ease-in-out infinite; animation-delay: -3s; }
+    .drift-1 { animation: driftSymbol 9s ease-in-out infinite; }
+    .drift-2 { animation: driftSymbol 11s ease-in-out infinite; animation-delay: -4s; }
+    .drift-3 { animation: driftSymbol 8s ease-in-out infinite; animation-delay: -2s; }
+  </style>
+
+  <!-- Deep Background Canvas -->
+  <rect width="1200" height="360" fill="url(#bg)"/>
+
+  <!-- Ambient Animated Glow Orbs -->
+  <circle class="orb-cyan" cx="180" cy="180" r="260" fill="url(#glowCyan)" filter="url(#blurGlow)"/>
+  <circle class="orb-indigo" cx="980" cy="140" r="300" fill="url(#glowIndigo)" filter="url(#blurGlow)"/>
+  <circle cx="600" cy="340" r="200" fill="url(#glowPurple)" filter="url(#blurGlow)" opacity="0.35"/>
+
+  <!-- Architectural Background Grid -->
+  <rect width="1200" height="360" fill="url(#grid)"/>
+
+  <!-- Floating Ambient Code Symbols -->
+  <g class="drift-1" transform="translate(630, 28)"><use href="#sym-code"/></g>
+  <g class="drift-2" transform="translate(1130, 18)"><use href="#sym-brace"/></g>
+  <g class="drift-3" transform="translate(560, 310)"><use href="#sym-atom"/></g>
+
+  <!-- LEFT HERO COLUMN -->
+  <g transform="translate(68, 52)">
+
+    <!-- Recruiter Available Status Indicator -->
+    <g transform="translate(0, 0)">
+      <rect width="268" height="30" rx="15" fill="#0C192E" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.2"/>
+      <!-- Radar pulse effect -->
+      <circle class="radar-pulse" cx="16" cy="15" r="4.5" fill="#10B981"/>
+      <circle cx="16" cy="15" r="4.5" fill="#10B981"/>
+      <text class="font-mono" x="32" y="19" font-size="11.5" font-weight="600" fill="#38BDF8" letter-spacing="1">AVAILABLE FOR OPPORTUNITIES</text>
+    </g>
+
+    <!-- Name Heading with animated gradient shimmer -->
+    <text class="font-sans" x="0" y="86" font-size="44" font-weight="800" fill="url(#nameShimmer)" letter-spacing="-0.5">
+      Md. Abir Hossen Juboraj
+    </text>
+
+    <!-- Professional Role Title -->
+    <text class="font-mono" x="0" y="122" font-size="18" font-weight="700" fill="url(#subGrad)" letter-spacing="2">
+      FULL-STACK DEVELOPER
+    </text>
+
+    <!-- Subtitle / Value Proposition -->
+    <text class="font-sans" x="0" y="152" font-size="14.5" fill="#94A3B8" font-weight="400">
+      Crafting scalable MERN &amp; Next.js web applications with clean, production-grade architecture.
+    </text>
+
+    <!-- Floating Interactive Tech Stack Badges -->
+    <g transform="translate(0, 184)">
+      <!-- React -->
+      <g class="badge-float-1" transform="translate(0, 0)">
+        <rect width="78" height="28" rx="6" fill="#1E293B" stroke="#61DAFB" stroke-opacity="0.45" stroke-width="1"/>
+        <circle cx="14" cy="14" r="3.5" fill="#61DAFB"/>
+        <text class="font-mono" x="26" y="18" font-size="12" font-weight="600" fill="#E2E8F0">React</text>
+      </g>
+      <!-- Next.js -->
+      <g class="badge-float-2" transform="translate(86, 0)">
+        <rect width="84" height="28" rx="6" fill="#1E293B" stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="1"/>
+        <text class="font-mono" x="14" y="18" font-size="12" font-weight="600" fill="#FFFFFF">Next.js</text>
+      </g>
+      <!-- Node.js -->
+      <g class="badge-float-3" transform="translate(178, 0)">
+        <rect width="88" height="28" rx="6" fill="#1E293B" stroke="#22C55E" stroke-opacity="0.45" stroke-width="1"/>
+        <circle cx="14" cy="14" r="3.5" fill="#22C55E"/>
+        <text class="font-mono" x="25" y="18" font-size="12" font-weight="600" fill="#E2E8F0">Node.js</text>
+      </g>
+      <!-- Express -->
+      <g class="badge-float-1" transform="translate(274, 0)">
+        <rect width="90" height="28" rx="6" fill="#1E293B" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="1"/>
+        <text class="font-mono" x="14" y="18" font-size="12" font-weight="600" fill="#E2E8F0">Express</text>
+      </g>
+      <!-- MongoDB -->
+      <g class="badge-float-2" transform="translate(372, 0)">
+        <rect width="94" height="28" rx="6" fill="#1E293B" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+        <circle cx="14" cy="14" r="3.5" fill="#10B981"/>
+        <text class="font-mono" x="25" y="18" font-size="12" font-weight="600" fill="#E2E8F0">MongoDB</text>
+      </g>
+      <!-- TypeScript -->
+      <g class="badge-float-3" transform="translate(474, 0)">
+        <rect width="98" height="28" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+        <text class="font-mono" x="14" y="18" font-size="12" font-weight="600" fill="#38BDF8">TypeScript</text>
+      </g>
+    </g>
+
+    <!-- Fast Recruiter Metrics Bar -->
+    <g transform="translate(0, 234)">
+      <rect width="572" height="42" rx="10" fill="#0E172A" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+
+      <text class="font-sans" x="20" y="26" font-size="12" fill="#94A3B8">Focus:</text>
+      <text class="font-sans" x="65" y="26" font-size="12" font-weight="600" fill="#38BDF8">Full-Stack MERN</text>
+
+      <line x1="185" y1="12" x2="185" y2="30" stroke="#334155" stroke-width="1"/>
+
+      <text class="font-sans" x="200" y="26" font-size="12" fill="#94A3B8">Active:</text>
+      <text class="font-sans" x="250" y="26" font-size="12" font-weight="600" fill="#A855F7">StudioSpace App</text>
+
+      <line x1="395" y1="12" x2="395" y2="30" stroke="#334155" stroke-width="1"/>
+
+      <text class="font-sans" x="410" y="26" font-size="12" fill="#94A3B8">Base:</text>
+      <text class="font-sans" x="452" y="26" font-size="12" font-weight="600" fill="#F1F5F9">Rajshahi, BD</text>
+    </g>
+
+  </g>
+
+  <!-- RIGHT GLASSMORPHIC IDE WINDOW CARD -->
+  <g transform="translate(688, 44)">
+
+    <!-- Window Drop Shadow / Outer Glass Container -->
+    <rect width="446" height="272" rx="14" fill="url(#cardGrad)" stroke="url(#cardBorder)" stroke-width="1.2"/>
+
+    <!-- Window Header Bar -->
+    <path d="M 0 14 C 0 6.268 6.268 0 14 0 L 432 0 C 439.732 0 446 6.268 446 14 L 446 36 L 0 36 Z" fill="#0C1424"/>
+    <line x1="0" y1="36" x2="446" y2="36" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Window Controls (Red / Yellow / Green) -->
+    <circle cx="20" cy="18" r="5" fill="#EF4444"/>
+    <circle cx="36" cy="18" r="5" fill="#F59E0B"/>
+    <circle cx="52" cy="18" r="5" fill="#10B981"/>
+
+    <!-- Active Tab File -->
+    <g transform="translate(74, 8)">
+      <rect width="138" height="24" rx="5" fill="#131E33" stroke="#334155" stroke-width="0.8"/>
+      <circle cx="16" cy="12" r="3" fill="#38BDF8"/>
+      <text class="font-mono" x="26" y="16" font-size="11" fill="#E2E8F0">developer.ts</text>
+    </g>
+
+    <!-- Code Block Lines -->
+    <g class="font-mono" font-size="12.5" xml:space="preserve" transform="translate(24, 58)">
+
+      <!-- Line Numbers -->
+      <g fill="#475569" font-size="11">
+        <text x="0" y="16">1</text>
+        <text x="0" y="38">2</text>
+        <text x="0" y="60">3</text>
+        <text x="0" y="82">4</text>
+        <text x="0" y="104">5</text>
+        <text x="0" y="126">6</text>
+        <text x="0" y="148">7</text>
+        <text x="0" y="170">8</text>
+      </g>
+
+      <!-- Code Syntax Highlighted -->
+      <g transform="translate(28, 0)">
+        <text x="0" y="16">
+          <tspan fill="#C084FC" font-weight="600">const</tspan> <tspan fill="#38BDF8">candidate</tspan> = {
+        </text>
+        <text x="0" y="38">
+          &nbsp;&nbsp;<tspan fill="#94A3B8">role:</tspan> <tspan fill="#34D399">"Full-Stack Web Engineer"</tspan>,
+        </text>
+        <text x="0" y="60">
+          &nbsp;&nbsp;<tspan fill="#94A3B8">focus:</tspan> [<tspan fill="#34D399">"React"</tspan>, <tspan fill="#34D399">"Next.js"</tspan>, <tspan fill="#34D399">"Node.js"</tspan>],
+        </text>
+        <text x="0" y="82">
+          &nbsp;&nbsp;<tspan fill="#94A3B8">backend:</tspan> [<tspan fill="#34D399">"Express"</tspan>, <tspan fill="#34D399">"JWT"</tspan>, <tspan fill="#34D399">"MongoDB"</tspan>],
+        </text>
+        <text x="0" y="104">
+          &nbsp;&nbsp;<tspan fill="#94A3B8">project:</tspan> <tspan fill="#F59E0B">"StudioSpace (Full-Stack)"</tspan>,
+        </text>
+        <text x="0" y="126">
+          &nbsp;&nbsp;<tspan fill="#94A3B8">mindset:</tspan> <tspan fill="#34D399">"High Performance &amp; Clean Code"</tspan>
+        </text>
+        <text x="0" y="148">
+          };
+        </text>
+        <text x="0" y="170">
+          <tspan fill="#38BDF8">hireCandidate</tspan>(<tspan fill="#38BDF8">candidate</tspan>);<tspan class="terminal-cursor" fill="#38BDF8">_</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- Bottom Status Bar -->
+    <g transform="translate(0, 246)">
+      <path d="M 0 0 L 446 0 L 446 16 C 446 22 440 26 432 26 L 14 26 C 6 26 0 22 0 16 Z" fill="#0C1424"/>
+      <circle cx="18" cy="13" r="3.5" fill="#38BDF8"/>
+      <text class="font-mono" x="28" y="16.5" font-size="10.5" fill="#64748B">main*  |  UTF-8  |  TypeScript  |  Prettier</text>
+      <text class="font-mono" x="424" y="16.5" font-size="10.5" fill="#10B981" text-anchor="end">READY</text>
+    </g>
+
+  </g>
+
 </svg>
