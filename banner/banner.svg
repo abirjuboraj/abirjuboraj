@@ -227,7 +227,7 @@
 <text class="mono" x="1119" y="57" font-size="17" font-weight="700" fill="#38bdf8" text-anchor="middle">&lt;/&gt;</text>
 </g>
 <g class="in" style="animation-delay:2.5s">
-<rect x="626" y="322" width="46" height="46" rx="13" fill="#0f1a2e" stroke="#818cf8" stroke-opacity=".5"/>
-<text class="mono" x="649" y="351" font-size="17" font-weight="700" fill="#818cf8" text-anchor="middle">{ }</text>
+<rect x="668" y="302" width="46" height="46" rx="13" fill="#0f1a2e" stroke="#818cf8" stroke-opacity=".5"/>
+<text class="mono" x="691" y="331" font-size="17" font-weight="700" fill="#818cf8" text-anchor="middle">{ }</text>
 </g>
 </svg>
