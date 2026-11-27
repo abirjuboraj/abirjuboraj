@@ -78,18 +78,17 @@ I am a **Full-Stack Web Developer** passionate about turning complex requirement
   <table border="0">
     <tr>
       <td align="center">
-        <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=abirjuboraj&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="410" alt="GitHub Stats" />
+        <img src="https://github-readme-stats.vercel.app/api?username=abirjuboraj&show_icons=true&theme=tokyonight&hide_border=true" width="410" alt="GitHub Stats" />
       </td>
       <td align="center">
-        <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=abirjuboraj&layout=compact&theme=tokyonight&hide_border=true" width="410" alt="Top Languages" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abirjuboraj&layout=compact&theme=tokyonight&hide_border=true" width="410" alt="Top Languages" />
       </td>
     </tr>
   </table>
 
   <br/>
 
-  <img src="https://streak-stats.demolab.com/?user=abirjuboraj&theme=tokyonight&hide_border=true" width="620" alt="GitHub Streak" />
-
+  <img src="https://streak-stats.demolab.com/?user=abirjuboraj&theme=tokyonight&hide_border=true&v=20261128" width="620" alt="GitHub Streak" />
 </div>
 
 ---
